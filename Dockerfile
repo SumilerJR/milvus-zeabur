@@ -1,4 +1,4 @@
-FROM milvusdb/milvus:v2.3.4
+FROM milvusdb/milvus:v2.6.4
 
 COPY milvus.yaml /milvus/configs/milvus.yaml
 
