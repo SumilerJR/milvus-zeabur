@@ -1,0 +1,11 @@
+common:
+  security:
+    authorizationEnabled: true
+
+etcd:
+  use:
+    embed: true
+
+minio:
+  use:
+    embed: true
